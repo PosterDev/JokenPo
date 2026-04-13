@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>JokenPo</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>JokenPo</h1>
+      <div class="botoes">
+        <button id="pedra" onclick="jogar('pedra')">&#x270A;</button>
+        <button id="papel" onclick="jogar('papel')">&#x1F91A;</button>
+        <button id="tesoura" onclick="jogar('tesoura')">&#x270C;</button>
+      </div>
+      <p id="resultado"></p>
+      <p id="placar-usuario">Você: <span id="human-score">0</span></p>
+      <p id="placar-computador">Alexa: <span id="computer-score">0</span></p>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
